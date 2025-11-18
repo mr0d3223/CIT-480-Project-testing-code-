@@ -400,3 +400,10 @@ body.venue-page footer .text-muted {
 #venueWebsiteLink:hover {
   color: #ff7ac7;
   text-decoration: underline;
+}
+
+.card, .card:hover {
+    transform: none !important;
+    transition: none !important;
+    box-shadow: none !important;
+}
